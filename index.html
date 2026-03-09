@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deployment Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>System Status</h1>
+            <div id="status-badge" class="badge">Checking...</div>
+        </header>
+
+        <main class="card">
+            <h2>Latest Deployment Info</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <label>Triggered At (Git Push):</label>
+                    <span id="push-time">--/--/---- --:--</span>
+                </div>
+                <div class="info-item">
+                    <label>Deployed At (Jenkins):</label>
+                    <span id="deploy-time">--/--/---- --:--</span>
+                </div>
+                <div class="info-item">
+                    <label>Build Status:</label>
+                    <span id="build-status" class="status-text">Pending</span>
+                </div>
+                <div class="info-item">
+                    <label>Environment:</label>
+                    <span id="env">AWS - Production</span>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
